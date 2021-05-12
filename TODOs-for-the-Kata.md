@@ -1,4 +1,4 @@
-This page is for describing todos for the branch which contains the version to be added to https://github.com/microsoft/QuantumKatas (hopefully). The branch for this is https://github.com/zsmihai/qchack-microsoft-challenge/tree/refactoring-for-kata
+This page is for describing todos for the branch which contains the version to be added to https://github.com/microsoft/QuantumKatas (hopefully). The branch for this is https://github.com/zsmihai/qchack-microsoft-challenge/tree/refactoring-for-kata . The format for the kata is different from what we implemented for QCHack: there is no C# harness, or user input; only tasks and tests in Q#.
 
 TODO List:
 When issues from this list are resolved, please mark them as (Done)
