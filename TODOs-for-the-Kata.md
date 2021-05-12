@@ -12,3 +12,4 @@ When issues from this list are resolved, please mark them as (Done)
 - Check that the code respects https://docs.microsoft.com/ro-ro/azure/quantum/contributing-style-guide as much as possible
 - Add more explanations, examples at each task
 - Add a Junyper notebook, like in the other Katas
+- Update readme
