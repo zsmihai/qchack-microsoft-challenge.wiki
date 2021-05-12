@@ -3,6 +3,7 @@ This page is for describing todos for the branch which contains the version to b
 TODO List:
 When issues from this list are resolved, please mark them as (Done)
 
+- (Done) Implement the file structure required by the kata format: Tasks.qs (with empty blocks which need to be filled), Tests.qs (with tests), ReferenceImplementations.qs (with example implementations for the tasks in Tasks.qs) 
 - Consider renaming the project from Mastermind to something else, like "Color guessing game" (the name Mastermind might be copyrighted or something similar)
 - Improve reference implementation for Task_1_5_MastermindCheckCondition_Reference and the others: break into smaller pieces, optimise to use fewer qubits, try to reduce the number of calls to oracles.
 - Add more tests. Each task should have as many tests as possible. When possible, tests should use techniques described here https://devblogs.microsoft.com/qsharp/inside-the-quantum-katas-part-2-testing-quantum-programs/ (where they make sense)
